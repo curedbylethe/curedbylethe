@@ -1,6 +1,6 @@
 # Parsa Jahanbani
 
-Product engineer based in Tehran, Iran.
+Product engineer based in Armenia, open to international engineering opportunities and collaboration.
 
 I spent three years building fintech applications, working on trading
 platforms, financial data interfaces and fund operations. These days,
@@ -18,7 +18,3 @@ the things I get wrong along the way.
 [Blog](https://curedbylethe.github.io/portfolio/blog/) ·
 [Email](mailto:jahanbani73@gmail.com) ·
 [Telegram](https://t.me/curedbylethe)
-
----
-
-Open to remote engineering opportunities and interesting collaborations.
